@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- HEADER COM SETA VOLTAR -->
+    <RelativeLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="@drawable/bg_header"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/btnVoltar"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@color/white"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <ImageView
+            android:layout_width="160dp"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:src="@drawable/logo_solaris"
+            android:adjustViewBounds="true"/>
+
+        <ImageView
+            android:id="@+id/btnPerfil"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/baseline_account_circle_24"
+            app:tint="@color/white"
+            android:clickable="true"
+            android:focusable="true"/>
+    </RelativeLayout>
+
+    <!-- SEARCH BAR -->
+    <androidx.appcompat.widget.SearchView
+        android:id="@+id/searchProdutos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/header"
+        android:layout_margin="12dp"
+        android:background="@drawable/bg_input_cadastro"
+        app:iconifiedByDefault="false"
+        app:queryHint="Buscar produtos..."/>
+
+    <!-- LISTA DE PRODUTOS -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerProdutos"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/searchProdutos"
+        android:layout_above="@id/menuBottom"
+        android:layout_marginHorizontal="8dp"
+        android:clipToPadding="false"
+        android:paddingBottom="80dp"/>
+
+    <!-- FLOATING ACTION BUTTON -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddProduct"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_above="@id/menuBottom"
+        android:layout_margin="16dp"
+        android:src="@drawable/ic_add"
+        app:backgroundTint="#FACC15"
+        app:tint="@android:color/black" />
+
+    <!-- RODAPÉ FIXO -->
+    <LinearLayout
+        android:id="@+id/menuBottom"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:background="@color/white"
+        android:elevation="8dp">
+        <LinearLayout android:id="@+id/btnHome" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_home"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Home" android:textSize="12sp"/></LinearLayout>
+        <LinearLayout android:id="@+id/btnCategorias" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_categorias"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Produtos" android:textSize="12sp"/></LinearLayout>
+        <LinearLayout android:id="@+id/btnCarrinho" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_cart"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Carrinho" android:textSize="12sp"/></LinearLayout>
+        <LinearLayout android:id="@+id/btnSobre" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_info"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sobre" android:textSize="12sp"/></LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

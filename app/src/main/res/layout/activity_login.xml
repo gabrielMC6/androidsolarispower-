@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- HEADER COM SETA VOLTAR -->
+    <RelativeLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="@drawable/bg_header"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/btnVoltar"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@color/white"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <ImageView
+            android:layout_width="160dp"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:src="@drawable/logo_solaris"
+            android:adjustViewBounds="true"/>
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/header"
+        android:layout_marginTop="0dp"
+        android:orientation="vertical"
+        android:padding="30dp">
+
+        <!-- TÍTULO -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:text="Login"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <!-- TIPO DE CONTA -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:text="Entrar como:"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/radioTipoConta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/radioCliente"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="Cliente" />
+
+            <RadioButton
+                android:id="@+id/radioEmpresa"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:text="Empresa" />
+        </RadioGroup>
+
+        <!-- LOGIN -->
+        <EditText
+            android:id="@+id/edtLogin"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="15dp"
+            android:background="@drawable/bg_input_cadastro"
+            android:hint="Digite seu login"
+            android:padding="12dp" />
+
+        <!-- SENHA -->
+        <EditText
+            android:id="@+id/edtSenha"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="25dp"
+            android:background="@drawable/bg_input_cadastro"
+            android:hint="Digite sua senha"
+            android:inputType="textPassword"
+            android:padding="12dp" />
+
+        <!-- BOTÃO -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEntrar"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="ENTRAR"
+            android:textColor="#000"
+            app:backgroundTint="#FACC15" />
+
+        <!-- ESQUECEU A SENHA? -->
+        <TextView
+            android:id="@+id/txtEsqueceuSenha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Esqueceu a senha?"
+            android:textColor="#2563EB"
+            android:textStyle="bold"
+            android:gravity="end"
+            android:layout_marginTop="5dp"/>
+
+        <!-- TEXTO -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Não tem conta?"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:textColor="#6B7280"/>
+
+        <!-- CADASTRO CLIENTE -->
+        <TextView
+            android:id="@+id/txtCadastroCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cadastre-se como Cliente"
+            android:textColor="#2563EB"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="8dp"/>
+
+        <!-- CADASTRO EMPRESA -->
+        <TextView
+            android:id="@+id/txtCadastroEmpresa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cadastre-se como Empresa"
+            android:textColor="#2563EB"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="5dp"/>
+
+    </LinearLayout>
+
+    <!-- RODAPÉ -->
+    <LinearLayout
+        android:id="@+id/menuBottom"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:background="@color/white"
+        android:elevation="8dp">
+        <LinearLayout android:id="@+id/btnHome" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_home"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Home" android:textSize="12sp"/></LinearLayout>
+        <LinearLayout android:id="@+id/btnCategorias" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_categorias"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Produtos" android:textSize="12sp"/></LinearLayout>
+        <LinearLayout android:id="@+id/btnCarrinho" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_cart"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Carrinho" android:textSize="12sp"/></LinearLayout>
+        <LinearLayout android:id="@+id/btnSobre" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_info"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sobre" android:textSize="12sp"/></LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

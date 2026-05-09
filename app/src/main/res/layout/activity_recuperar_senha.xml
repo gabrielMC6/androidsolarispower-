@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- HEADER COM SETA VOLTAR -->
+    <RelativeLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="@drawable/bg_header"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/btnVoltar"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@color/white"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <ImageView
+            android:layout_width="160dp"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:src="@drawable/logo_solaris"
+            android:adjustViewBounds="true"/>
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/header"
+        android:layout_above="@id/menuBottom">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Recuperar Senha"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/blue_primary"
+                android:gravity="center"
+                android:layout_marginTop="20dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="20dp"
+                android:orientation="vertical">
+
+                <EditText
+                    android:id="@+id/edtEmailRecuperar"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:hint="Email cadastrado"
+                    android:background="@drawable/bg_input_cadastro"
+                    android:padding="12dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRecuperar"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:text="RECUPERAR AGORA"
+                    android:textColor="#000"
+                    android:layout_marginTop="20dp"
+                    app:backgroundTint="#FACC15"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/menuBottom"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:background="@color/white"
+        android:elevation="8dp">
+        <LinearLayout android:id="@+id/btnHome" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_home"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Home" android:textSize="12sp"/></LinearLayout>
+        <LinearLayout android:id="@+id/btnCategorias" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_categorias"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Produtos" android:textSize="12sp"/></LinearLayout>
+        <LinearLayout android:id="@+id/btnCarrinho" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_cart"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Carrinho" android:textSize="12sp"/></LinearLayout>
+        <LinearLayout android:id="@+id/btnSobre" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_info"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sobre" android:textSize="12sp"/></LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

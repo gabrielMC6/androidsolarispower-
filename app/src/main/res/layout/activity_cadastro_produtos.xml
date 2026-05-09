@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- HEADER COM SETA VOLTAR -->
+    <RelativeLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="@drawable/bg_header"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/btnVoltar"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@color/white"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <ImageView
+            android:layout_width="160dp"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:src="@drawable/logo_solaris"
+            android:adjustViewBounds="true"/>
+
+        <ImageView
+            android:id="@+id/btnPerfilTopo"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/baseline_account_circle_24"
+            app:tint="@color/white"
+            android:clickable="true"
+            android:focusable="true"/>
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/header"
+        android:layout_above="@id/menuBottom"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cadastro de Produtos"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#000"
+                android:gravity="center" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Preencha os dados do produto abaixo e clique em salvar."
+                android:gravity="center"
+                android:textColor="#4B5563" />
+
+            <ImageView
+                android:id="@+id/imgProdutoPreview"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:layout_marginTop="20dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/kit_solar_1"
+                android:contentDescription="Preview do produto"
+                android:background="@drawable/bg_card"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEscolherImagem"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="12dp"
+                android:text="Selecionar imagem"
+                android:textColor="#000"
+                app:backgroundTint="#FACC15"/>
+
+            <EditText
+                android:id="@+id/edtProdutoNome"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="18dp"
+                android:hint="Nome do produto"
+                android:background="@drawable/bg_input_cadastro"
+                android:padding="12dp"/>
+
+            <EditText
+                android:id="@+id/edtProdutoCategoria"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:hint="Categoria"
+                android:background="@drawable/bg_input_cadastro"
+                android:padding="12dp"/>
+
+            <EditText
+                android:id="@+id/edtProdutoPreco"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:hint="Preço"
+                android:inputType="numberDecimal"
+                android:background="@drawable/bg_input_cadastro"
+                android:padding="12dp"/>
+
+            <EditText
+                android:id="@+id/edtProdutoQuantidade"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:hint="Quantidade em estoque"
+                android:inputType="number"
+                android:background="@drawable/bg_input_cadastro"
+                android:padding="12dp"/>
+
+            <EditText
+                android:id="@+id/edtProdutoDescricao"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginTop="10dp"
+                android:hint="Descrição do produto"
+                android:inputType="textMultiLine"
+                android:background="@drawable/bg_input_cadastro"
+                android:padding="12dp"
+                android:gravity="top"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSalvarProduto"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="18dp"
+                android:text="Salvar produto"
+                android:textColor="#000"
+                app:backgroundTint="#FACC15"/>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/menuBottom"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:background="@color/white"
+        android:elevation="8dp">
+
+        <LinearLayout
+            android:id="@+id/btnHome"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_home"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Home"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/btnCategorias" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_categorias"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Categorias"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/btnCarrinho" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_cart"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Carrinho"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/btnSobre" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_info"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sobre"/>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

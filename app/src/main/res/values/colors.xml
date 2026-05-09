@@ -1,0 +1,8 @@
+<resources>
+    <color name="background">#F3F4F6</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="blue_primary">#1E40AF</color>
+    <color name="border">#D1D5DB</color>
+    <color name="text">#111827</color>
+</resources>

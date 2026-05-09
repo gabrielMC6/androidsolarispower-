@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">SolarisPower</string>
+
+    <!-- HOME -->
+    <string name="titulo_home">Energia Solar: O Futuro Brilhante da Sua Casa</string>
+    <string name="descricao_home">Transforme sua casa com energia solar. Reduza suas contas de energia e contribua para um planeta mais verde. Descubra como começar.</string>
+    <string name="btn_saiba_mais">Saiba Mais</string>
+    <string name="btn_ver_produtos">Ver Produtos</string>
+
+    <!-- MENU -->
+    <string name="menu_home">Home</string>
+    <string name="menu_categorias">Categorias</string>
+    <string name="menu_carrinho">Carrinho</string>
+    <string name="menu_sobre">Sobre</string>
+    <string name="menu_menu">Menu</string>
+
+    <!-- ACESSIBILIDADE -->
+    <string name="desc_logo">Logo Solaris Power</string>
+    <string name="desc_banner">Imagem energia solar</string>
+    <string name="desc_menu">Abrir menu</string>
+</resources>
